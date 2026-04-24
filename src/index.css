@@ -1,0 +1,167 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap");
+@import url('https://use.typekit.net/fqr3wvj.css');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 font-sans text-gray-500;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-display font-bold;
+  }
+}
+
+@layer components {
+  /* Duolingo-style buttons */
+  .btn-primary {
+    @apply bg-primary-blue text-white font-bold py-2.5 px-4 sm:py-3 sm:px-6 rounded-2xl shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-200 border-b-4 border-blue-600 text-sm sm:text-base min-h-[44px];
+  }
+
+  .btn-primary:active {
+    @apply translate-y-1 border-b-2;
+  }
+
+  .btn-success {
+    @apply bg-success text-white font-bold py-2.5 px-4 sm:py-3 sm:px-6 rounded-2xl shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-200 border-b-4 border-green-700 text-sm sm:text-base min-h-[44px];
+  }
+
+  .btn-success:active {
+    @apply translate-y-1 border-b-2;
+  }
+
+  .btn-orange {
+    @apply bg-primary-orange text-white font-bold py-2.5 px-4 sm:py-3 sm:px-6 rounded-2xl shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-200 border-b-4 border-orange-600 text-sm sm:text-base min-h-[44px];
+  }
+
+  .btn-orange:active {
+    @apply translate-y-1 border-b-2;
+  }
+
+  .btn-purple {
+    @apply bg-primary-purple text-white font-bold py-2.5 px-4 sm:py-3 sm:px-6 rounded-2xl shadow-md hover:shadow-lg transform hover:scale-105 transition-all duration-200 border-b-4 border-purple-700 text-sm sm:text-base min-h-[44px];
+  }
+
+  .btn-purple:active {
+    @apply translate-y-1 border-b-2;
+  }
+
+  .btn-secondary {
+    @apply bg-white text-gray-400 font-bold py-2.5 px-4 sm:py-3 sm:px-6 rounded-2xl shadow-md hover:shadow-lg border-2 border-gray-200 hover:border-gray-300 transition-all duration-200 text-sm sm:text-base min-h-[44px];
+  }
+
+  /* Duolingo-style cards */
+  .card {
+    @apply bg-white rounded-2xl shadow-card border-2 border-gray-100 p-4 sm:p-5 md:p-6 hover:shadow-hover transition-all duration-200;
+  }
+
+  .card-interactive {
+    @apply card cursor-pointer transform hover:scale-102 hover:-translate-y-1;
+  }
+
+  /* Progress bars */
+  .progress-bar {
+    @apply w-full h-4 bg-gray-100 rounded-full overflow-hidden;
+  }
+
+  .progress-fill {
+    @apply h-full bg-gradient-to-r from-primary-blue to-primary-purple rounded-full transition-all duration-500;
+  }
+
+  /* Badges */
+  .badge {
+    @apply inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-bold;
+  }
+
+  .badge-success {
+    @apply badge bg-green-100 text-success;
+  }
+
+  .badge-warning {
+    @apply badge bg-yellow-100 text-warning;
+  }
+
+  .badge-error {
+    @apply badge bg-red-100 text-error;
+  }
+
+  .badge-blue {
+    @apply badge bg-blue-100 text-primary-blue;
+  }
+
+  .badge-purple {
+    @apply badge bg-purple-100 text-primary-purple;
+  }
+
+  .badge-orange {
+    @apply badge bg-orange-100 text-primary-orange;
+  }
+
+  /* Input fields */
+  .input-field {
+    @apply w-full px-3 py-2.5 sm:px-4 sm:py-3 rounded-2xl border-2 border-gray-200 focus:border-primary-blue focus:outline-none focus:ring-4 focus:ring-blue-100 transition-all duration-200 font-medium text-sm sm:text-base min-h-[44px];
+  }
+
+  /* Navigation items */
+  .nav-item {
+    @apply flex items-center gap-1 sm:gap-2 px-1.5 py-1.5 sm:px-4 sm:py-2 rounded-xl sm:rounded-2xl font-bold transition-all duration-200 text-xs sm:text-base min-h-[36px] sm:min-h-[44px];
+  }
+
+  .nav-item-active-parent {
+    @apply nav-item bg-primary-blue text-white shadow-md;
+  }
+
+  .nav-item-active-teacher {
+    @apply nav-item bg-success text-white shadow-md;
+  }
+
+  .nav-item-inactive {
+    @apply nav-item text-gray-300 hover:text-gray-400 hover:bg-gray-50;
+  }
+
+  /* Stat cards */
+  .stat-card {
+    @apply card text-center;
+  }
+
+  .stat-icon {
+    @apply w-8 h-8 sm:w-10 sm:h-10 md:w-12 md:h-12 mx-auto mb-2 sm:mb-3 p-1.5 sm:p-2 rounded-2xl;
+  }
+
+  /* Character/Avatar circles */
+  .avatar-circle {
+    @apply w-12 h-12 sm:w-14 sm:h-14 md:w-16 md:h-16 rounded-full flex items-center justify-center font-bold text-lg sm:text-xl md:text-2xl shadow-md border-2 sm:border-4 border-white;
+  }
+
+  /* Leaderboard styles */
+  .leaderboard-item {
+    @apply flex items-center gap-4 p-4 rounded-2xl bg-white border-2 border-gray-100 hover:border-primary-blue transition-all duration-200;
+  }
+
+  .leaderboard-item-highlight {
+    @apply leaderboard-item bg-gradient-to-r from-green-50 to-blue-50 border-success;
+  }
+}
+
+@keyframes slide-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out forwards;
+}
